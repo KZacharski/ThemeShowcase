@@ -54,10 +54,356 @@
             android:exported="false"
             android:theme="@style/Theme.Material3.DayNight.NoActionBar"/>
 
+
         <activity
-            android:name=".Material3DayNightSideSheetDialog"
+            android:name=".Material3Dark"
             android:exported="false"
-            android:theme="@style/Theme.Material3.DayNight.SideSheetDialog"/>
+            android:theme="@style/Theme.Material3.Dark"/>
+
+        <activity
+            android:name=".Material3DarkDialog"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Dark.Dialog"/>
+
+        <activity
+            android:name=".Material3DarkDialogAlert"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Dark.Dialog.Alert"/>
+
+        <activity
+            android:name=".Material3DarkDialogMinWidth"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Dark.Dialog.MinWidth"/>
+
+        <activity
+            android:name=".Material3DarkDialogWhenLarge"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Dark.DialogWhenLarge"/>
+
+        <activity
+            android:name=".Material3DarkNoActionBar"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Dark.NoActionBar"/>
+
+
+        <activity
+            android:name=".Material3Light"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Light"/>
+
+        <activity
+            android:name=".Material3LightDialog"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Light.Dialog"/>
+
+        <activity
+            android:name=".Material3LightDialogAlert"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Light.Dialog.Alert"/>
+
+        <activity
+            android:name=".Material3LightDialogMinWidth"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Light.Dialog.MinWidth"/>
+
+        <activity
+            android:name=".Material3LightDialogWhenLarge"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Light.DialogWhenLarge"/>
+
+        <activity
+            android:name=".Material3LightNoActionBar"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.Light.NoActionBar"/>
+
+
+
+        <activity
+            android:name=".Material3DynamicColorsDayNight"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.DynamicColors.DayNight"/>
+
+        <activity
+            android:name=".Material3DynamicColorsDark"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.DynamicColors.Dark"/>
+
+        <activity
+            android:name=".Material3DynamicColorsLight"
+            android:exported="false"
+            android:theme="@style/Theme.Material3.DynamicColors.Light"/>
+
+
+      <activity
+          android:name=".MaterialComponents"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents"/>
+      <activity
+          android:name=".MaterialComponentsBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNight"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight"/>
+      <activity
+          android:name=".MaterialComponentsDayNightBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDarkActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.DarkActionBar"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDarkActionBarBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.DarkActionBar.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialog"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogAlert"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.Alert"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogAlertBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.Alert.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogFixedSize"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.FixedSize"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogFixedSizeBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.FixedSize.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogMinWidth"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.MinWidth"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogMinWidthBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.Dialog.MinWidth.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightDialogWhenLarge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.DialogWhenLarge"/>
+      <activity
+          android:name=".MaterialComponentsDayNightNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"/>
+      <activity
+          android:name=".MaterialComponentsDayNightNoActionBarBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDialog"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog"/>
+      <activity
+          android:name=".MaterialComponentsDialogAlert"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.Alert"/>
+      <activity
+          android:name=".MaterialComponentsDialogAlertBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.Alert.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDialogBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDialogFixedSize"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.FixedSize"/>
+      <activity
+          android:name=".MaterialComponentsDialogFixedSizeBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.FixedSize.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDialogMinWidth"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.MinWidth"/>
+      <activity
+          android:name=".MaterialComponentsDialogMinWidthBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Dialog.MinWidth.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsDialogWhenLarge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.DialogWhenLarge"/>
+      <activity
+          android:name=".MaterialComponentsNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.NoActionBar"/>
+      <activity
+          android:name=".MaterialComponentsDialogNoActionBarBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.NoActionBar.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLight"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light"/>
+      <activity
+          android:name=".MaterialComponentsLightBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLightDarkActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.DarkActionBar"/>
+      <activity
+          android:name=".MaterialComponentsLightDarkActionBarBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.DarkActionBar.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLightDialog"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogAlert"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.Alert"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogAlertBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.Alert.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogFixedSize"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.FixedSize"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogFixedSizeBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.FixedSize.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogMinWidth"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.MinWidth"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogMinWidthBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.Dialog.MinWidth.Bridge"/>
+      <activity
+          android:name=".MaterialComponentsLightDialogWhenLarge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.DialogWhenLarge"/>
+      <activity
+          android:name=".MaterialComponentsLightNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"/>
+      <activity
+          android:name=".MaterialComponentsLightNoActionBarBridge"
+          android:exported="false"
+          android:theme="@style/Theme.MaterialComponents.Light.NoActionBar.Bridge"/>
+
+      <activity
+          android:name=".AppCompat"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat"/>
+      <activity
+          android:name=".AppCompatDayNight"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight"/>
+      <activity
+          android:name=".AppCompatDayNightDarkActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"/>
+      <activity
+          android:name=".AppCompatDayNightDialog"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight.Dialog"/>
+      <activity
+          android:name=".AppCompatDayNightDialogAlert"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight.Dialog.Alert"/>
+      <activity
+          android:name=".AppCompatDayNightDialogMinWidth"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight.Dialog.MinWidth"/>
+      <activity
+          android:name=".AppCompatDayNightDialogWhenLarge"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight.DialogWhenLarge"/>
+      <activity
+          android:name=".AppCompatDayNightNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"/>
+      <activity
+          android:name=".AppCompatDialog"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Dialog"/>
+      <activity
+          android:name=".AppCompatDialogAlert"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Dialog.Alert"/>
+      <activity
+          android:name=".AppCompatDialogMinWidth"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Dialog.MinWidth"/>
+      <activity
+          android:name=".AppCompatDialogWhenLarge"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.DialogWhenLarge"/>
+      <activity
+          android:name=".AppCompatNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.NoActionBar"/>
+      <activity
+          android:name=".AppCompatLight"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light"/>
+      <activity
+          android:name=".AppCompatLightDarkActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light.DarkActionBar"/>
+      <activity
+          android:name=".AppCompatLightDialog"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light.Dialog"/>
+      <activity
+          android:name=".AppCompatLightDialogAlert"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light.Dialog.Alert"/>
+      <activity
+          android:name=".AppCompatLightDialogMinWidth"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light.Dialog.MinWidth"/>
+      <activity
+          android:name=".AppCompatLightDialogWhenLarge"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light.DialogWhenLarge"/>
+      <activity
+          android:name=".AppCompatLightNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+
+
+
+
+
+
+
+
+
+
+
+        <activity
+            android:name=".Holo"
+            android:exported="false"
+            android:theme="@android:style/Theme.Holo"/>
+
+
 
     </application>
 

@@ -55,10 +55,410 @@
                 android:text="Theme.Material3.DayNight.DialogWhenLarge" />
 
             <Button
+                android:id="@+id/button11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DayNightNoActionBar"
+                android:text="Theme.Material3.DayNight.NoActionBar" />
+
+            <Button
+                android:id="@+id/button19"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3Dark"
+                android:text="Theme.Material3.Dark" />
+
+            <Button
+                android:id="@+id/button20"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DarkDialog"
+                android:text="Theme.Material3.Dark.Dialog" />
+
+            <Button
+                android:id="@+id/button21"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DarkDialogAlert"
+                android:text="Theme.Material3.Dark.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button22"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DarkDialogMinWidth"
+                android:text="Theme.Material3.Dark.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button24"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DarkNoActionBar"
+                android:text="Theme.Material3.Dark.NoActionBar" />
+
+            <Button
+                android:id="@+id/button25"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3Light"
+                android:text="Theme.Material3.Light" />
+
+            <Button
+                android:id="@+id/button26"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3LightDialog"
+                android:text="Theme.Material3.Light.Dialog" />
+
+            <Button
+                android:id="@+id/button27"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3LightDialogAlert"
+                android:text="Theme.Material3.Light.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button28"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3LightDialogMinWidth"
+                android:text="Theme.Material3.Light.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button29"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3LightDialogWhenLarge"
+                android:text="Theme.Material3.Light.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button30"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3LightNoActionBar"
+                android:text="Theme.Material3.Light.NoActionBar" />
+
+            <Button
+                android:id="@+id/button31"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DynamicColorsDayNight"
+                android:text="Theme.Material3.DynamicColors.DayNight" />
+
+            <Button
+                android:id="@+id/button32"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DynamicColorsDark"
+                android:text="Theme.Material3.DynamicColors.Dark" />
+
+            <Button
+                android:id="@+id/button33"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterial3DynamicColorsLight"
+                android:text="Theme.Material3.DynamicColors.Light" />
+
+            <Button
                 android:id="@+id/button2"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponents"
                 android:text="Theme.MaterialComponents" />
+
+            <Button
+                android:id="@+id/button12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsBridge"
+                android:text="Theme.MaterialComponents.Bridge" />
+
+            <Button
+                android:id="@+id/button14"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNight"
+                android:text="Theme.MaterialComponents.DayNight" />
+
+            <Button
+                android:id="@+id/button15"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightBridge"
+                android:text="Theme.MaterialComponents.DayNight.Bridge" />
+
+            <Button
+                android:id="@+id/button16"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDarkActionBar"
+                android:text="Theme.MaterialComponents.DayNight.DarkActionBar" />
+
+            <Button
+                android:id="@+id/button17"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDarkActionBarBridge"
+                android:text="Theme.MaterialComponents.DayNight.DarkActionBar.Bridge" />
+
+            <Button
+                android:id="@+id/button18"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialog"
+                android:text="Theme.MaterialComponents.DayNight.Dialog" />
+
+            <Button
+                android:id="@+id/button23"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogAlert"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button34"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogAlertBridge"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.Alert.Bridge" />
+
+            <Button
+                android:id="@+id/button35"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogBridge"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.Bridge" />
+
+            <Button
+                android:id="@+id/button36"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogFixedSize"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.FixedSize" />
+
+            <Button
+                android:id="@+id/button37"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogFixedSizeBridge"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.FixedSize.Bridge" />
+
+            <Button
+                android:id="@+id/button38"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogMinWidth"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button39"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogMinWidthBridge"
+                android:text="Theme.MaterialComponents.DayNight.Dialog.MinWidth.Bridge" />
+
+            <Button
+                android:id="@+id/button40"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightDialogWhenLarge"
+                android:text="Theme.MaterialComponents.DayNight.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button41"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightNoActionBar"
+                android:text="Theme.MaterialComponents.DayNight.NoActionBar" />
+
+            <Button
+                android:id="@+id/button42"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDayNightNoActionBarBridge"
+                android:text="Theme.MaterialComponents.DayNight.NoActionBar.Bridge" />
+
+            <Button
+                android:id="@+id/button43"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialog"
+                android:text="Theme.MaterialComponents.Dialog" />
+
+            <Button
+                android:id="@+id/button13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogAlert"
+                android:text="Theme.MaterialComponents.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button44"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogAlertBridge"
+                android:text="Theme.MaterialComponents.Dialog.Alert.Bridge" />
+
+            <Button
+                android:id="@+id/button45"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogBridge"
+                android:text="Theme.MaterialComponents.Dialog.Bridge" />
+
+            <Button
+                android:id="@+id/button46"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogFixedSize"
+                android:text="Theme.MaterialComponents.Dialog.FixedSize" />
+
+            <Button
+                android:id="@+id/button47"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogFixedSizeBridge"
+                android:text="Theme.MaterialComponents.Dialog.FixedSize.Bridge" />
+
+            <Button
+                android:id="@+id/button48"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogMinWidth"
+                android:text="Theme.MaterialComponents.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button49"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogMinWidthBridge"
+                android:text="Theme.MaterialComponents.Dialog.MinWidth.Bridge" />
+
+            <Button
+                android:id="@+id/button50"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsDialogWhenLarge"
+                android:text="Theme.MaterialComponents.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button51"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsNoActionBar"
+                android:text="Theme.MaterialComponents.NoActionBar" />
+
+            <Button
+                android:id="@+id/button52"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsNoActionBarBridge"
+                android:text="Theme.MaterialComponents.NoActionBar.Bridge" />
+
+            <Button
+                android:id="@+id/button53"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLight"
+                android:text="Theme.MaterialComponents.Light" />
+
+            <Button
+                android:id="@+id/button54"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightBridge"
+                android:text="Theme.MaterialComponents.Light.Bridge" />
+
+            <Button
+                android:id="@+id/button55"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDarkActionBar"
+                android:text="Theme.MaterialComponents.Light.DarkActionBar" />
+
+            <Button
+                android:id="@+id/button56"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDarkActionBarBridge"
+                android:text="Theme.MaterialComponents.Light.DarkActionBar.Bridge" />
+
+            <Button
+                android:id="@+id/button57"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialog"
+                android:text="Theme.MaterialComponents.Light.Dialog" />
+
+            <Button
+                android:id="@+id/button58"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogAlert"
+                android:text="Theme.MaterialComponents.Light.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button59"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogAlertBridge"
+                android:text="Theme.MaterialComponents.Light.Dialog.Alert.Bridge" />
+
+            <Button
+                android:id="@+id/button60"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogBridge"
+                android:text="Theme.MaterialComponents.Light.Dialog.Bridge" />
+
+            <Button
+                android:id="@+id/button61"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogFixedSize"
+                android:text="Theme.MaterialComponents.Light.Dialog.FixedSize" />
+
+            <Button
+                android:id="@+id/button62"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogFixedSizeBridge"
+                android:text="Theme.MaterialComponents.Light.Dialog.FixedSize.Bridge" />
+
+            <Button
+                android:id="@+id/button63"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogMinWidth"
+                android:text="Theme.MaterialComponents.Light.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button64"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogMinWidthBridge"
+                android:text="Theme.MaterialComponents.Light.Dialog.MinWidth.Bridge" />
+
+            <Button
+                android:id="@+id/button65"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightDialogWhenLarge"
+                android:text="Theme.MaterialComponents.Light.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button66"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightNoActionBar"
+                android:text="Theme.MaterialComponents.Light.NoActionBar" />
+
+            <Button
+                android:id="@+id/button67"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickMaterialComponentsLightNoActionBarBridge"
+                android:text="Theme.MaterialComponents.Light.NoActionBar.Bridge" />
 
             <Button
                 android:id="@+id/button3"
@@ -82,6 +482,7 @@
                 android:id="@+id/button5"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:onClick="onClickHolo"
                 android:text="Theme.Holo" />
 
         </LinearLayout>
