@@ -464,7 +464,169 @@
                 android:id="@+id/button3"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:onClick="onClickAppCompat"
                 android:text="Theme.AppCompat" />
+
+            <Button
+                android:id="@+id/button68"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNight"
+                android:text="Theme.AppCompat.DayNight" />
+
+            <Button
+                android:id="@+id/button69"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNightDarkActionBar"
+                android:text="Theme.AppCompat.DayNight.DarkActionBar" />
+
+            <Button
+                android:id="@+id/button70"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNightDialog"
+                android:text="Theme.AppCompat.DayNight.Dialog" />
+
+            <Button
+                android:id="@+id/button71"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNightDialogAlert"
+                android:text="Theme.AppCompat.DayNight.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button72"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNightDialogMinWidth"
+                android:text="Theme.AppCompat.DayNight.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button73"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNightDialogWhenLarge"
+                android:text="Theme.AppCompat.DayNight.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button74"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDayNightNoActionBar"
+                android:text="Theme.AppCompat.DayNight.NoActionBar" />
+
+            <Button
+                android:id="@+id/button75"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDialog"
+                android:text="Theme.AppCompat.Dialog" />
+
+            <Button
+                android:id="@+id/button76"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDialogAlert"
+                android:text="Theme.AppCompat.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button77"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDialogMinWidth"
+                android:text="Theme.AppCompat.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button78"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatDialogWhenLarge"
+                android:text="Theme.AppCompat.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button79"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatNoActionBar"
+                android:text="Theme.AppCompat.NoActionBar" />
+
+            <Button
+                android:id="@+id/button80"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLight"
+                android:text="Theme.AppCompat.Light" />
+
+            <Button
+                android:id="@+id/button81"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLightDarkActionBar"
+                android:text="Theme.AppCompat.Light.DarkActionBar" />
+
+            <Button
+                android:id="@+id/button82"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLightDialog"
+                android:text="Theme.AppCompat.Light.Dialog" />
+
+            <Button
+                android:id="@+id/button83"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLightDialogAlert"
+                android:text="Theme.AppCompat.Light.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button84"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLightDialogMinWidth"
+                android:text="Theme.AppCompat.Light.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button85"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLightDialogWhenLarge"
+                android:text="Theme.AppCompat.Light.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button86"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickAppCompatLightNoActionBar"
+                android:text="Theme.AppCompat.Light.NoActionBar" />
+
+            <Button
+                android:id="@+id/button87"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickDesign"
+                android:text="Theme.Design" />
+
+            <Button
+                android:id="@+id/button88"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickDesignNoActionBar"
+                android:text="Theme.Design.NoActionBar" />
+
+            <Button
+                android:id="@+id/button89"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickDesignLight"
+                android:text="Theme.Design.Light" />
+
+            <Button
+                android:id="@+id/button90"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickDesignLightNoActionBar"
+                android:text="Theme.Design.Light.NoActionBar" />
 
             <TextView
                 android:id="@+id/textView3"
@@ -476,14 +638,246 @@
                 android:id="@+id/button4"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:onClick="onClickActivityTheme"
                 android:text="Theme" />
+
+            <Button
+                android:id="@+id/button91"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeBlack"
+                android:text="Theme.Black" />
+
+            <Button
+                android:id="@+id/button92"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeBlackNoTitleBar"
+                android:text="Theme.Black.NoTitleBar" />
+
+            <Button
+                android:id="@+id/button93"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeBlackNoTitleBarFullscreen"
+                android:text="Theme.Black.NoTitleBar.Fullscreen" />
+
+            <Button
+                android:id="@+id/button94"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefault"
+                android:text="Theme.DeviceDefault" />
+
+            <Button
+                android:id="@+id/button95"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDayNight"
+                android:text="Theme.DeviceDefault.DayNight" />
+
+            <Button
+                android:id="@+id/button96"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialog"
+                android:text="Theme.DeviceDefault.Dialog" />
+
+            <Button
+                android:id="@+id/button97"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialogAlert"
+                android:text="Theme.DeviceDefault.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button98"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialogMinWidth"
+                android:text="Theme.DeviceDefault.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button99"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialogNoActionBar"
+                android:text="Theme.DeviceDefault.Dialog.NoActionBar" />
+
+            <Button
+                android:id="@+id/button100"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialogNoActionBarMinWidth"
+                android:text="Theme.DeviceDefault.Dialog.NoActionBar.MinWidth" />
+
+            <Button
+                android:id="@+id/button101"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialogWhenLarge"
+                android:text="Theme.DeviceDefault.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/button102"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultDialogWhenLargeNoActionBar"
+                android:text="Theme.DeviceDefault.DialogWhenLarge.NoActionBar" />
+
+            <Button
+                android:id="@+id/button103"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultInputMethod"
+                android:text="Theme.DeviceDefault.InputMethod" />
+
+            <Button
+                android:id="@+id/button104"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultLight"
+                android:text="Theme.DeviceDefault.Light" />
+
+            <Button
+                android:id="@+id/button105"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultLightDarkActionBar"
+                android:text="Theme.DeviceDefault.Light.DarkActionBar" />
+
+            <Button
+                android:id="@+id/button106"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultLightDialog"
+                android:text="Theme.DeviceDefault.Light.Dialog" />
+
+            <Button
+                android:id="@+id/button107"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultLightDialogAlert"
+                android:text="Theme.DeviceDefault.Light.Dialog.Alert" />
+
+            <Button
+                android:id="@+id/button108"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultLightDialogMinWidth"
+                android:text="Theme.DeviceDefault.Light.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/button109"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeDeviceDefaultLightDialogNoActionBar"
+                android:text="Theme.DeviceDefault.Light.Dialog.NoActionBar" />
 
             <Button
                 android:id="@+id/button5"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:onClick="onClickHolo"
+                android:onClick="onClickActivityThemeHolo"
                 android:text="Theme.Holo" />
+
+            <Button
+                android:id="@+id/buttonholodialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloDialog"
+                android:text="Theme.Holo.Dialog" />
+
+            <Button
+                android:id="@+id/buttonholodialogminwidth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloDialogMinWidth"
+                android:text="Theme.Holo.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/buttonholodialognoactionbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloDialogNoActionBar"
+                android:text="Theme.Holo.Dialog.NoActionBar" />
+
+            <Button
+                android:id="@+id/buttonholodialognoactionbarminwidth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloDialogNoActionBarMinWidth"
+                android:text="Theme.Holo.Dialog.NoActionBar.MinWidth" />
+
+            <Button
+                android:id="@+id/buttonholodialogwhenlargenoactionbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloDialogWhenLargeNoActionBar"
+                android:text="Theme.Holo.DialogWhenLarge.NoActionBar" />
+
+            <Button
+                android:id="@+id/buttonholodialogwhenlarge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloDialogWhenLarge"
+                android:text="Theme.Holo.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/buttonhololightdialog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLightDialog"
+                android:text="Theme.Holo.Light.Dialog" />
+
+            <Button
+                android:id="@+id/buttonhololightdialogminwidth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLightDialogMinWidth"
+                android:text="Theme.Holo.Light.Dialog.MinWidth" />
+
+            <Button
+                android:id="@+id/buttonhololightdialognoactionbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLightDialogNoActionBar"
+                android:text="Theme.Holo.Light.Dialog.NoActionBar" />
+
+            <Button
+                android:id="@+id/buttonhololightdialognoactionbarminwidth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLightDialogNoActionBarMinWidth"
+                android:text="Theme.Holo.Light.Dialog.NoActionBar.MinWidth" />
+
+            <Button
+                android:id="@+id/buttonhololightdialogwhenlarge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLightDialogWhenLarge"
+                android:text="Theme.Holo.Light.DialogWhenLarge" />
+
+            <Button
+                android:id="@+id/buttonhololightdialogwhenlargenoactionbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLightDialogWhenLargeNoActionBar"
+                android:text="Theme.Holo.Light.DialogWhenLarge.NoActionBar" />
+
+            <Button
+                android:id="@+id/buttonhololight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloLight"
+                android:text="Theme.Holo.Light" />
+
+            <Button
+                android:id="@+id/buttonholoinputmethod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloInputMethod"
+                android:text="Theme.Holo.InputMethod" />
 
         </LinearLayout>
     </ScrollView>

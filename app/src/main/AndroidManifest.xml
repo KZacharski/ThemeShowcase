@@ -387,6 +387,189 @@
           android:name=".AppCompatLightNoActionBar"
           android:exported="false"
           android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+      <activity
+          android:name=".Design"
+          android:exported="false"
+          android:theme="@style/Theme.Design"/>
+      <activity
+          android:name=".DesignNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.Design.NoActionBar"/>
+      <activity
+          android:name=".DesignLight"
+          android:exported="false"
+          android:theme="@style/Theme.Design.Light"/>
+      <activity
+          android:name=".DesignLightNoActionBar"
+          android:exported="false"
+          android:theme="@style/Theme.Design.Light.NoActionBar"/>
+
+
+
+
+
+
+
+      <activity
+          android:name=".Theme"
+          android:exported="false"
+          android:theme="@android:style/Theme"/>
+      <activity
+          android:name=".ThemeBlack"
+          android:exported="false"
+          android:theme="@android:style/Theme.Black"/>
+      <activity
+          android:name=".ThemeBlackNoTitleBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Black.NoTitleBar"/>
+      <activity
+          android:name=".ThemeBlackNoTitleBarFullscreen"
+          android:exported="false"
+          android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"/>
+      <activity
+          android:name=".ThemeDeviceDefault"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDayNight"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.DayNight"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialog"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Dialog"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialogAlert"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Dialog.Alert"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialogMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Dialog.MinWidth"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialogNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Dialog.NoActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialogNoActionBarMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Dialog.NoActionBar.MinWidth"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialogWhenLarge"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.DialogWhenLarge"/>
+      <activity
+          android:name=".ThemeDeviceDefaultDialogWhenLargeNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.DialogWhenLarge.NoActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultInputMethod"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.InputMethod"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLight"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDarkActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.DarkActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialog"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.Dialog"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialogAlert"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.Dialog.Alert"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialogMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.Dialog.MinWidth"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialogNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.Dialog.NoActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialogNoActionBarMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.Dialog.NoActionBar.MinWidth"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialogWhenLarge"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.DialogWhenLarge"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightDialogWhenLargeNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.DialogWhenLarge.NoActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightNoActionBarFullscreen"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar.Fullscreen"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightNoActionBarOverscan"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar.Overscan"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightNoActionBarTranslucentDecor"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar.TranslucentDecor"/>
+      <activity
+          android:name=".ThemeDeviceDefaultLightPanel"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Light.Panel"/>
+      <activity
+          android:name=".ThemeDeviceDefaultNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.NoActionBar"/>
+      <activity
+          android:name=".ThemeDeviceDefaultNoActionBarFullscreen"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen"/>
+      <activity
+          android:name=".ThemeDeviceDefaultNoActionBarOverscan"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Overscan"/>
+      <activity
+          android:name=".ThemeDeviceDefaultNoActionBarTranslucentDecor"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.NoActionBar.TranslucentDecor"/>
+      <activity
+          android:name=".ThemeDeviceDefaultPanel"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Panel"/>
+      <activity
+          android:name=".ThemeDeviceDefaultSettings"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Settings"/>
+      <activity
+          android:name=".ThemeDeviceDefaultWallpaper"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Wallpaper"/>
+      <activity
+          android:name=".ThemeDeviceDefaultWallpaperNoTitleBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.DeviceDefault.Wallpaper.NoTitleBar"/>
+      <activity
+          android:name=".ThemeDialog"
+          android:exported="false"
+          android:theme="@android:style/Theme.Dialog"/>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -402,6 +585,114 @@
             android:name=".Holo"
             android:exported="false"
             android:theme="@android:style/Theme.Holo"/>
+      <activity
+          android:name=".ThemeHoloDialog"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Dialog"/>
+      <activity
+          android:name=".ThemeHoloDialogMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Dialog.MinWidth"/>
+      <activity
+          android:name=".ThemeHoloDialogNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Dialog.NoActionBar"/>
+      <activity
+          android:name=".ThemeHoloDialogNoActionBarMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Dialog.NoActionBar.MinWidth"/>
+      <activity
+          android:name=".ThemeHoloDialogWhenLargeNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.DialogWhenLarge.NoActionBar"/>
+      <activity
+          android:name=".ThemeHoloDialogWhenLarge"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.DialogWhenLarge"/>
+      <activity
+          android:name=".ThemeHoloLightDialog"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.Dialog"/>
+      <activity
+          android:name=".ThemeHoloLightDialogMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.Dialog.MinWidth"/>
+      <activity
+          android:name=".ThemeHoloLightDialogNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.Dialog.NoActionBar"/>
+      <activity
+          android:name=".ThemeHoloLightDialogNoActionBarMinWidth"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.Dialog.NoActionBar.MinWidth"/>
+      <activity
+          android:name=".ThemeHoloLightDialogWhenLarge"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.DialogWhenLarge"/>
+      <activity
+          android:name=".ThemeHoloLightDialogWhenLargeNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.DialogWhenLarge.NoActionBar"/>
+      <activity
+          android:name=".ThemeHoloLight"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light"/>
+      <activity
+          android:name=".ThemeHoloInputMethod"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.InputMethod"/>
+      <activity
+          android:name=".ThemeHoloNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.NoActionBar"/>
+      <activity
+          android:name=".ThemeHoloNoActionBarFullscreen"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.NoActionBar.Fullscreen"/>
+      <activity
+          android:name=".ThemeHoloNoActionBarOverscan"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.NoActionBar.Overscan"/>
+      <activity
+          android:name=".ThemeHoloNoActionBarTranslucentDecor"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.NoActionBar.TranslucentDecor"/>
+      <activity
+          android:name=".ThemeHoloPanel"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Panel"/>
+      <activity
+          android:name=".ThemeHoloWallpaper"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Wallpaper"/>
+      <activity
+          android:name=".ThemeHoloWallpaperNoTitleBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Wallpaper.NoTitleBar"/>
+      <activity
+          android:name=".ThemeHoloLightPanel"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.Panel"/>
+      <activity
+          android:name=".ThemeHoloLightDarkActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.DarkActionBar"/>
+      <activity
+          android:name=".ThemeHoloLightNoActionBar"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.NoActionBar"/>
+      <activity
+          android:name=".ThemeHoloLightNoActionBarFullscreen"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.NoActionBar.Fullscreen"/>
+      <activity
+          android:name=".ThemeHoloLightNoActionBarOverscan"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.NoActionBar.Overscan"/>
+      <activity
+          android:name=".ThemeHoloLightNoActionBarTranslucentDecor"
+          android:exported="false"
+          android:theme="@android:style/Theme.Holo.Light.NoActionBar.TranslucentDecor"/>
 
 
 
