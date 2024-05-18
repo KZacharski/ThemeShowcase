@@ -879,6 +879,27 @@
                 android:onClick="onClickActivityThemeHoloInputMethod"
                 android:text="Theme.Holo.InputMethod" />
 
+            <Button
+                android:id="@+id/buttonholonoactionbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloNoActionBar"
+                android:text="Theme.Holo.NoActionBar" />
+
+            <Button
+                android:id="@+id/buttonholonoactionbarfullscreen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloNoActionBarFullscreen"
+                android:text="Theme.Holo.NoActionBar.Fullscreen" />
+
+            <Button
+                android:id="@+id/buttonholonoactionbaroverscan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="onClickActivityThemeHoloNoActionBarOverscan"
+                android:text="Theme.Holo.NoActionBar.Overscan" />
+
         </LinearLayout>
     </ScrollView>
 </androidx.constraintlayout.widget.ConstraintLayout>
