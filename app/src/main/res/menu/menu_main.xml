@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:android2="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity">
+
+    <item
+        android:id="@+id/about"
+        app:showAsAction="never"
+        android2:title="About app"/>
+    <item
+        android:id="@+id/update"
+        app:showAsAction="never"
+        android2:title="Get updates"/>
+    <item
+        android:id="@+id/changelog"
+        app:showAsAction="never"
+        android2:title="Changelog"/>
+</menu>

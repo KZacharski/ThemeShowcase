@@ -2,7 +2,10 @@ package xyz.puffercat.themeshowcase;
 
 import android.app.Activity;
 import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.View;
 
 public class MainActivity extends Activity {
@@ -11,6 +14,30 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
     }
+    public boolean onCreateOptionsMenu(Menu menu) {
+        // Inflate the menu; this adds items to the action bar if it is present.
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+    public boolean onOptionsItemSelected(MenuItem item) { switch(item.getItemId()) {
+        case R.id.about:
+            Intent intent = new Intent(this, About.class);
+            startActivity(intent);
+            return(true);
+        case R.id.update:
+            Intent browserIntent = new Intent(Intent.ACTION_VIEW, Uri.parse("https://apps.puffercat.xyz/details/ThemeShowcase"));
+            startActivity(browserIntent);
+            return(true);
+        case R.id.changelog:
+            Intent changelogIntent = new Intent(this, Changelog.class);
+            startActivity(changelogIntent);
+            return(true);
+    }
+        return(super.onOptionsItemSelected(item));
+    }
+
+
+
 
     public void onClickMaterial3DayNight(View v)
     {
@@ -721,24 +748,281 @@ public void onClickActivityThemeDeviceDefaultDialogWhenLarge(View v)
         Intent intent = new Intent(this, ThemeHoloLightNoActionBarTranslucentDecor.class);
         startActivity(intent);
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    public void onClickActivityThemeInputMethod(View v)
+    {
+        Intent intent = new Intent(this, ThemeInputMethod.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeLight(View v)
+    {
+        Intent intent = new Intent(this, ThemeLight.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeLightNoTitleBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeLightNoTitleBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeLightNoTitleBarFullscreen(View v)
+    {
+        Intent intent = new Intent(this, ThemeLightNoTitleBarFullscreen.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeLightPanel(View v)
+    {
+        Intent intent = new Intent(this, ThemeLightPanel.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeLightWallpaperSettings(View v)
+    {
+        Intent intent = new Intent(this, ThemeLightWallpaperSettings.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterial(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterial.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialog(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialog.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogAlert(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogAlert.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogMinWidth(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogMinWidth.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogNoActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogNoActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogNoActionBarMinWidth(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogNoActionBarMinWidth.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogPresentation(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogPresentation.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogWhenLarge(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogWhenLarge.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialDialogWhenLargeNoActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialDialogWhenLargeNoActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialInputMethod(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialInputMethod.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLight(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLight.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDarkActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDarkActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialog(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialog.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogAlert(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogAlert.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogMinWidth(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogMinWidth.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogNoActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogNoActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogNoActionBarMinWidth(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogNoActionBarMinWidth.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogPresentation(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogPresentation.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogWhenLarge(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogWhenLarge.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogWhenLargeDarkActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogWhenLargeDarkActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightDialogWhenLargeNoActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightDialogWhenLargeNoActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightLightStatusBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightLightStatusBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightNoActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightNoActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightNoActionBarFullscreen(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightNoActionBarFullscreen.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightNoActionBarOverscan(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightNoActionBarOverscan.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightNoActionBarTranslucentDecor(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightNoActionBarTranslucentDecor.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightPanel(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightPanel.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialLightVoice(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialLightVoice.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialNoActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialNoActionBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialNoActionBarFullscreen(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialNoActionBarFullscreen.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialNoActionBarTranslucentDecor(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialNoActionBarTranslucentDecor.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialPanel(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialPanel.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialSettings(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialSettings.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialVoice(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialVoice.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialWallpaper(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialWallpaper.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeMaterialWallpaperNoTitleBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeMaterialWallpaperNoTitleBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeNoDisplay(View v)
+    {
+        Intent intent = new Intent(this, ThemeNoDisplay.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeNoTitleBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeNoTitleBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeNoTitleBarFullscreen(View v)
+    {
+        Intent intent = new Intent(this, ThemeNoTitleBarFullscreen.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeNoTitleBarOverlayActionModes(View v)
+    {
+        Intent intent = new Intent(this, ThemeNoTitleBarOverlayActionModes.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemePanel(View v)
+    {
+        Intent intent = new Intent(this, ThemePanel.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeTranslucent(View v)
+    {
+        Intent intent = new Intent(this, ThemeTranslucent.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeTranslucentNoTitleBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeTranslucentNoTitleBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeTranslucentNoTitleBarFullscreen(View v)
+    {
+        Intent intent = new Intent(this, ThemeTranslucentNoTitleBarFullscreen.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeWallpaper(View v)
+    {
+        Intent intent = new Intent(this, ThemeWallpaper.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeWallpaperNoTitleBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeWallpaperNoTitleBar.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeWallpaperNoTitleBarFullscreen(View v)
+    {
+        Intent intent = new Intent(this, ThemeWallpaperNoTitleBarFullscreen.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeWallpaperSettings(View v)
+    {
+        Intent intent = new Intent(this, ThemeWallpaperSettings.class);
+        startActivity(intent);
+    }
+    public void onClickActivityThemeWithActionBar(View v)
+    {
+        Intent intent = new Intent(this, ThemeWithActionBar.class);
+        startActivity(intent);
+    }
 
 
 
